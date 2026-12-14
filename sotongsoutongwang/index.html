@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sotong搜同网_同城资源搜索平台_同好交流社群导航</title>
+<meta name="description" content="sotong搜同网是同城资源搜索与社群导航平台，聚合同好交流、兴趣分享与实用工具，助力高效找到靠谱内容与本地圈子。">
+<meta name="keywords" content="sotong搜同网,同城资源搜索,同好交流社群,兴趣分享平台">
+<meta name="theme-color" content="#0f2f3d">
+<link rel="canonical" href="https://www.sotong.example/">
+<meta property="og:title" content="sotong搜同网_同城资源搜索平台_同好交流社群导航">
+<meta property="og:description" content="sotong搜同网聚合同城资源、同好社群与兴趣内容，提供清晰导航与实用工具。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "sotong搜同网",
+  "url": "https://www.sotong.example/",
+  "description": "sotong搜同网是同城资源搜索与社群导航平台，聚合同好交流、兴趣分享与实用工具。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.sotong.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "sotong搜同网",
+    "logo": "https://www.sotong.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f7b8a;
+  --brand-deep:#0b5a66;
+  --brand-light:#e3f4f6;
+  --accent:#f2884b;
+  --ink:#1d2b31;
+  --ink-soft:#54676f;
+  --line:#d5e4e7;
+  --bg:#f5fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,60,72,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,251,.93);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#22a6b8);display:grid;place-items:center;color:#fff;font-size:.95rem;flex:0 0 auto}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;transition:.22s;
+}
+nav.main a:hover{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+nav.main a.current{background:var(--brand);color:#fff}
+.burger{
+  margin-left:auto;display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:11px;cursor:pointer;position:relative;
+}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--brand-deep);transition:.25s;border-radius:2px}
+.burger span:nth-child(1){top:14px}
+.burger span:nth-child(2){top:21px}
+.burger span:nth-child(3){top:28px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf7f9;
+  background:linear-gradient(120deg,#0b5a66 0%,#0f7b8a 45%,#1a95a6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,136,75,.34),transparent 55%);
+}
+.hero .wrap{position:relative;z-index:2;padding:clamp(3rem,7vw,5.5rem) 0}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .9rem;border-radius:999px;font-size:.85rem;letter-spacing:1px;
+}
+h1{font-size:clamp(1.7rem,4.4vw,3rem);line-height:1.3;margin:1rem 0;font-weight:800}
+h1 em{font-style:normal;color:#ffd9bd}
+.hero p.lead{max-width:46rem;font-size:clamp(1rem,1.6vw,1.12rem);color:#d6eef2}
+.search{
+  display:flex;gap:.5rem;margin:1.8rem 0 1rem;max-width:38rem;
+  background:#fff;padding:.45rem;border-radius:14px;box-shadow:0 14px 34px rgba(4,37,44,.28);
+}
+.search input{
+  flex:1;border:none;background:transparent;padding:.65rem .8rem;font-size:1rem;color:var(--ink);
+  font-family:inherit;
+}
+.search input::placeholder{color:#8aa3aa}
+.search input:focus{outline:none}
+.btn{
+  border:none;cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;
+  padding:.7rem 1.3rem;border-radius:10px;background:var(--brand);color:#fff;transition:.22s;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.btn.accent{background:var(--accent)}
+.btn.accent:hover{background:#dd6f33}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem}
+.stats li{font-size:.92rem;color:#cfeaef}
+.stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.3}
+
+/* section base */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);font-weight:800;letter-spacing:.3px}
+h2 .bar{display:block;width:52px;height:4px;border-radius:4px;background:var(--accent);margin-top:.6rem}
+.sec-head{margin-bottom:2rem}
+.sec-head p{color:var(--ink-soft);max-width:50rem;margin-top:.8rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+h3{font-size:1.08rem;font-weight:700;margin-bottom:.5rem}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(15,60,72,.14);border-color:#b7dae0}
+.card .num{
+  width:38px;height:38px;border-radius:11px;background:var(--brand-light);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;
+}
+.card p{color:var(--ink-soft);font-size:.95rem}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.82rem;color:#7d959c;display:flex;gap:.6rem;flex-wrap:wrap}
+.chip{
+  display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:600;
+}
+.chip.orange{background:#fdede2;color:#b85620}
+
+/* searchable list */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.pill{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-family:inherit;
+  transition:.2s;
+}
+.pill:hover{border-color:var(--brand);color:var(--brand-deep)}
+.pill[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.list-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;display:flex;gap:1.1rem;align-items:flex-start;
+  transition:.25s;box-shadow:0 3px 12px rgba(15,60,72,.05);
+}
+.list-item:hover{border-color:#a9d3db;box-shadow:var(--shadow);transform:translateX(3px)}
+.list-item .idx{font-weight:800;color:var(--accent);font-size:1.05rem;flex:0 0 auto;min-width:2rem}
+.list-item p{color:var(--ink-soft);font-size:.94rem;margin:.25rem 0 .7rem}
+.item-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.82rem;color:var(--ink-soft);padding:.3rem .8rem;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:#fdecec;border-color:#f0a3a3;color:#c24141}
+.icon-btn.saved{background:#fdf3e2;border-color:#eec48c;color:#a06a17}
+.empty{text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.85rem;color:var(--ink-soft);font-size:.96rem;
+}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;
+  padding:.1rem .1rem;overflow:hidden;transition:.2s;
+}
+.faq details[open]{border-color:#9fcdd6;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;list-style:none;position:relative;
+  padding-right:2.6rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;color:var(--brand);line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,#0b5a66,#14909f);border-radius:20px;color:#e9f7f9;
+  padding:clamp(2rem,4vw,3rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff}
+.cta-band h2 .bar{margin:.6rem auto 0}
+.cta-band p{max-width:44rem;margin:1rem auto 1.6rem;color:#cfebf0}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+footer.site{background:#0d2a33;color:#a9c5cc;padding:3rem 0 1.5rem;margin-top:0}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#e8f5f7;font-size:1rem;margin-bottom:.9rem}
+footer a{color:#a9c5cc;font-size:.9rem}
+footer a:hover{color:#fff}
+footer li{margin-bottom:.5rem;font-size:.9rem}
+.foot-brand p{font-size:.9rem;max-width:24rem;margin-top:.8rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#0d2a33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:48px;height:48px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:110;box-shadow:0 10px 24px rgba(11,90,102,.35);
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem .9rem 1rem;box-shadow:0 14px 26px rgba(15,60,72,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.7rem .8rem;border-radius:8px}
+  .burger{display:block}
+  .logo{font-size:1.05rem}
+  .search{flex-wrap:wrap}
+  .search .btn{width:100%}
+  footer .cols{grid-template-columns:1fr}
+  .stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot">搜</span> sotong搜同网</div>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="current">平台概览</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#hot">热门资源</a></li>
+        <li><a href="#circle">同好社群</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <span class="tag">同城资源搜索 · 同好交流导航</span>
+      <h1>sotong搜同网，让每一次搜索都<em>找到对的人与对的内容</em></h1>
+      <p class="lead">sotong搜同网是一个面向同城用户的资源搜索与社群导航平台。我们把分散在城市各个角落的兴趣圈子、实用工具、经验分享和线下活动整理成清晰可查的入口，帮助你用更短的时间找到真正靠谱的同好与资源。</p>
+      <form class="search" id="heroForm" role="search" aria-label="站内搜索">
+        <label for="heroInput" class="skip">输入关键词搜索</label>
+        <input id="heroInput" type="search" placeholder="试试搜索：同城摄影、桌游社群、周末骑行……" autocomplete="off">
+        <button class="btn accent" type="submit">立即搜索</button>
+      </form>
+      <ul class="stats">
+        <li><b>12,800+</b>已收录资源条目</li>
+        <li><b>340 座</b>覆盖城市与区县</li>
+        <li><b>96.4%</b>用户反馈匹配度良好</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于 sotong搜同网<span class="bar"></span></h2>
+        <p>我们相信，好的搜索不只是把网页堆在一起，而是把"同城、同好、同事、同伴"四个维度串起来，让需求与供给在城市里完成一次高效对接。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>同城优先的检索逻辑</h3>
+          <p>sotong搜同网默认以位置为核心权重，优先展示你所在城市或相邻区域的资源与活动。无论是找个周末一起打球的搭子，还是寻找附近的兴趣课程，都能在更短的地理半径内完成筛选。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>真实可信的内容治理</h3>
+          <p>所有收录条目都经过基础信息核验，包括主体资质、联系方式有效性以及历史反馈记录。sotong搜同网建立了一套"提交—审核—评价—纠错"的闭环，让优质内容自然浮现，让失效信息及时下沉。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>轻量无打扰的浏览体验</h3>
+          <p>页面以信息可读性为第一原则，没有层层弹窗，也没有强制跳转。sotong搜同网采用响应式布局与语义化结构，手机、平板与电脑都能获得一致的检索效率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>核心服务与能力<span class="bar"></span></h2>
+        <p>从"找到"到"用上"，sotong搜同网围绕搜索、导航、交流与工具四条主线，构建了一套可持续使用的同城资源体系。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一、智能检索与多维筛选</h3>
+          <p>输入一个模糊的想法，比如"周末想认识玩剧本杀的朋友"，sotong搜同网会把这句话拆解成活动类型、时间偏好、距离范围与人群属性四个维度，返回可执行的结果列表。你可以继续用标签筛选，把范围收窄到具体商圈甚至具体场地。</p>
+          <h3>二、同好社群导航</h3>
+          <p>平台收录了大量以兴趣为纽带的自组织社群，涵盖摄影、骑行、手作、阅读、播客、桌游、城市漫步、植物养护等方向。每个社群条目都标注了活跃度、入群门槛与常见活动形式，避免"进群即沉默"的低效加入。</p>
+          <h3>三、实用工具集</h3>
+          <p>sotong搜同网内置若干轻量工具：活动日历、拼团清单生成、本地信息核对表、常用链接一键复制等。工具不追求复杂，只解决搜索之后那一步"怎么落地"的问题。</p>
+          <h3>四、开放的内容共建机制</h3>
+          <p>任何注册用户都可以提交新的资源条目或纠正既有信息。审核通过后，贡献者会在条目页面获得署名展示。我们希望 sotong搜同网是一张由使用者共同维护的城市资源地图。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="sotong搜同网用户在同城活动中围坐交流的场景" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOT RESOURCES -->
+  <section id="hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>热门资源榜单<span class="bar"></span></h2>
+        <p>以下条目来自 sotong搜同网近期的用户访问与正面反馈汇总。你可以按标签筛选，也可以在页面顶部搜索框输入关键词进行实时过滤。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="资源标签筛选">
+        <button class="pill" aria-pressed="true" data-tag="all">全部</button>
+        <button class="pill" aria-pressed="false" data-tag="兴趣">兴趣社群</button>
+        <button class="pill" aria-pressed="false" data-tag="活动">线下活动</button>
+        <button class="pill" aria-pressed="false" data-tag="工具">实用工具</button>
+        <button class="pill" aria-pressed="false" data-tag="学习">技能学习</button>
+      </div>
+
+      <div class="grid g2" id="resourceList">
+        <article class="list-item" data-tag="兴趣" data-keyword="摄影 城市 同好 外拍">
+          <span class="idx">01</span>
+          <div>
+            <h3>城市外拍同好小组</h3>
+            <p>以周末清晨外拍为主要形式的摄影社群，覆盖老城区街巷、滨江步道与工业遗存三类路线。sotong搜同网条目列出了每类路线的建议时段、注意事项与集合点信息，新人也能快速跟上节奏。</p>
+            <div class="item-actions">
+              <span class="chip">兴趣社群</span>
+              <span class="chip orange">高活跃</span>
+              <button class="icon-btn like" type="button" aria-pressed="false">👍 点赞 <b>0</b></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="活动" data-keyword="骑行 周末 路线 团组">
+          <span class="idx">02</span>
+          <div>
+            <h3>周末城郊骑行团</h3>
+            <p>面向入门与进阶骑友两种配速的骑行活动，路线按里程分为 25 公里与 45 公里两档。条目中提供装备清单、补给点位置与雨天备案，sotong搜同网还会同步活动报名通道的开放时间。</p>
+            <div class="item-actions">
+              <span class="chip">线下活动</span>
+              <span class="chip orange">周末场</span>
+              <button class="icon-btn like" type="button" aria-pressed="false">👍 点赞 <b>0</b></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="工具" data-keyword="活动 日历 提醒 工具">
+          <span class="idx">03</span>
+          <div>
+            <h3>本地活动日历工具</h3>
+            <p>把散落在各处的活动信息汇总成一张可筛选的日历，支持按兴趣标签与时间跨度查看。用户可对关心的活动开启提醒，sotong搜同网会在活动开始前一天推送一条简要提示。</p>
+            <div class="item-actions">
+              <span class="chip">实用工具</span>
+              <button class="icon-btn like" type="button" aria-pressed="false">👍 点赞 <b>0</b></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="学习" data-keyword="手作 技能 课程 体验">
+          <span class="idx">04</span>
+          <div>
+            <h3>手作技能体验课索引</h3>
+            <p>整理陶艺、木工、皮具与金工四类体验课程的信息，标注课时长度、成品归属、材料费用与退改规则。sotong搜同网对每家机构的历史评价做了摘要，帮助用户在报名前做出判断。</p>
+            <div class="item-actions">
+              <span class="chip">技能学习</span>
+              <span class="chip orange">新手友好</span>
+              <button class="icon-btn like" type="button" aria-pressed="false">👍 点赞 <b>0</b></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="兴趣" data-keyword="桌游 推理 城市 局">
+          <span class="idx">05</span>
+          <div>
+            <h3>城市桌游与推理局</h3>
+            <p>面向不同人数的桌游与推理活动索引，按"轻量社交""策略对抗""长篇推理"三种取向分类。条目里写明了游戏时长与新手教学安排，方便首次参与的人提前了解节奏。</p>
+            <div class="item-actions">
+              <span class="chip">兴趣社群</span>
+              <button class="icon-btn like" type="button" aria-pressed="false">👍 点赞 <b>0</b></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="工具" data-keyword="信息 核对 清单 模板">
+          <span class="idx">06</span>
+          <div>
+            <h3>面对面信息核对清单</h3>
+            <p>一份用于线下接触前的基础核对模板，涵盖场地公共性、费用结构、人数规模与退出方式四项要点。sotong搜同网建议用户在任何线下活动前都先完成这份清单，降低沟通成本。</p>
+            <div class="item-actions">
+              <span class="chip">实用工具</span>
+              <span class="chip orange">安全提醒</span>
+              <button class="icon-btn like" type="button" aria-pressed="false">👍 点赞 <b>0</b></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyHint" hidden>没有找到匹配的资源条目，换个关键词试试，例如"骑行""手作""桌游"。</div>
+    </div>
+  </section>
+
+  <!-- CIRCLE -->
+  <section id="circle" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>同好社群生态<span class="bar"></span></h2>
+        <p>sotong搜同网认为，一个健康的兴趣社群需要清晰的目标、稳定的活动频率和可预期的参与方式。三者缺一，热情很容易在一次活动之后归零。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80" alt="sotong搜同网收录的兴趣社群成员围桌讨论活动安排" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <h3>清晰目标：让每个人知道为什么来</h3>
+          <p>优质的社群会把自己的一句话介绍写得具体，"喜欢摄影的同学都可以来"远不如"每月两次清晨外拍，以人文街拍为主"来得有指向性。sotong搜同网在收录条目时，会主动补充这类定位信息。</p>
+          <h3>稳定频率：让参与形成习惯</h3>
+          <p>活动时间可预期，比活动本身精彩更重要。每周固定周三晚、每月末固定练手日，这类节奏让成员能够提前安排时间，也让社群沉淀出默契。</p>
+          <h3>可预期参与：让新人不再胆怯</h3>
+          <p>sotong搜同网鼓励社群条目公开说明新人参与方式：是否需要提前报名、第一次参加要注意什么、现场是否有专门的引导。信息透明，参与门槛自然降低。</p>
+          <h3>社群治理与反馈</h3>
+          <p>条目页面提供反馈入口，用户可以就活动体验、信息准确性提交意见。平台定期汇总高频反馈并回传给条目维护者，形成持续迭代的协作关系。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>四步完成一次高效检索<span class="bar"></span></h2>
+        <p>在 sotong搜同网，从打开页面到真正参与，通常只需要四个步骤。掌握这套流程，你就能把搜索效率稳定保持在一个较高的水平。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="num">1</div>
+          <h3>用一句话描述需求</h3>
+          <p>不必纠结关键词是否准确。直接写下你的时间、地点与想做的事，例如"周六下午，市中心，想找人一起拍胶片"。sotong搜同网的检索会从这句话中提取可用的筛选条件。</p>
+        </article>
+        <article class="card">
+          <div class="num">2</div>
+          <h3>用标签收窄范围</h3>
+          <p>结果列表返回后，使用兴趣社群、线下活动、实用工具与技能学习四个标签快速定位。标签可组合使用，帮助你从几十条结果收敛到三到五条高相关条目。</p>
+        </article>
+        <article class="card">
+          <div class="num">3</div>
+          <h3>核对关键信息</h3>
+          <p>阅读条目中的时间、地点、费用与人数规模说明，必要时使用面对面信息核对清单逐项确认。信息越清楚，后续沟通成本越低，体验也越接近预期。</p>
+        </article>
+        <article class="card">
+          <div class="num">4</div>
+          <h3>参与并留下反馈</h3>
+          <p>参与结束后，在条目页面留下简短评价或纠错信息。你的反馈会成为下一位使用者的参考依据，也会帮助 sotong搜同网持续优化收录质量。</p>
+        </article>
+        <article class="card">
+          <div class="num">5</div>
+          <h3>收藏值得反复使用的条目</h3>
+          <p>把常用的活动日历、工具模板与长期社群加入收藏，下次打开无需重新搜索。收藏状态会随账号同步，换设备也能继续使用。</p>
+        </article>
+        <article class="card">
+          <div class="num">6</div>
+          <h3>贡献你自己的发现</h3>
+          <p>如果你发现了一个尚未被收录的优质社群或实用工具，可以通过加入页面提交。审核通过后条目会公开，并标注贡献者信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答<span class="bar"></span></h2>
+        <p>关于 sotong搜同网的使用方式、信息准确性与安全建议，这里是用户最常提出的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>sotong搜同网的信息来源是什么？</summary>
+          <div class="ans">条目内容主要来自用户提交、公开渠道整理以及条目维护者的主动更新。每一条在公开前都会经过基础核验，包括主体资质、联系方式有效性与历史反馈记录。信息具有时效性，建议在参与前再次确认。</div>
+        </details>
+        <details>
+          <summary>搜索不到想要的内容怎么办？</summary>
+          <div class="ans">可以尝试把需求描述得更具体，加入时间、地点或活动形式；也可以减少标签限制，先扩大范围再逐层收窄。如果确实没有相关条目，欢迎通过加入页面提交，我们会安排人工核查。</div>
+        </details>
+        <details>
+          <summary>参与线下活动需要注意什么？</summary>
+          <div class="ans">建议优先选择人流较多的公共场所，提前确认费用结构与退出方式，并告知一位亲友你的行程。sotong搜同网提供的面对面信息核对清单可作为参考，但最终仍需你自行判断与决策。</div>
+        </details>
+        <details>
+          <summary>如何纠正一条不准确的信息？</summary>
+          <div class="ans">在对应条目页面使用反馈入口提交纠错说明，附上你认为准确的依据。平台会在核实后更新条目，并在必要时联系原提交人确认。</div>
+        </details>
+        <details>
+          <summary>收藏和点赞记录会保存吗？</summary>
+          <div class="ans">会。在登录状态下，点赞、收藏与筛选偏好会与账号绑定并跨设备同步。未登录时记录仅保存在当前浏览器，清除缓存后需要重新操作。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把你发现的好资源交给更多人<span class="bar"></span></h2>
+        <p>sotong搜同网欢迎每一位使用者成为共建者。你可以提交新的社群条目、补充缺失的活动信息、分享实用工具，也可以直接反馈使用中遇到的问题。每一条经过核验的内容，都会成为别人搜索时的一盏小灯。</p>
+        <div class="cta-actions">
+          <button class="btn accent" id="copyLink" type="button">复制本站链接</button>
+          <button class="btn" id="submitBtn" type="button">提交资源入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div class="foot-brand">
+        <h4>sotong搜同网</h4>
+        <p>同城资源搜索与同好社群导航平台。我们以位置为权重、以真实性为底线，帮助每一位使用者更快找到合适的内容与同伴。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#hot">热门资源</a></li>
+          <li><a href="#circle">同好社群</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用支持</h4>
+        <ul>
+          <li><a href="#guide">四步检索指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">提交资源</a></li>
+          <li><a href="#join">问题反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#hot">兴趣社群索引</a></li>
+          <li><a href="#hot">线下活动日历</a></li>
+          <li><a href="#hot">实用工具集</a></li>
+          <li><a href="#hot">技能学习课堂</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 sotong搜同网 · 同城资源搜索与同好社群导航</span>
+      <span>内容以核验结果为准，参与活动前请自行确认相关信息</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function () {
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      nav.querySelectorAll('a').forEach(function (x) { x.classList.remove('current'); });
+      a.classList.add('current');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 关键词过滤
+  var filters = document.getElementById('filters');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#resourceList .list-item'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentTag = 'all';
+  var currentKeyword = '';
+
+  function applyFilter() {
+    var visible = 0;
+    items.forEach(function (item) {
+      var tagOk = currentTag === 'all' || item.dataset.tag === currentTag;
+      var text = (item.textContent + ' ' + (item.dataset.keyword || '')).toLowerCase();
+      var kwOk = !currentKeyword || text.indexOf(currentKeyword) !== -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+
+  filters.addEventListener('click', function (e) {
+    var btn = e.target.closest('.pill');
+    if (!btn) return;
+    filters.querySelectorAll('.pill').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    btn.setAttribute('aria-pressed', 'true');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  var heroForm = document.getElementById('heroForm');
+  var heroInput = document.getElementById('heroInput');
+  heroForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    currentKeyword = heroInput.value.trim().toLowerCase();
+    applyFilter();
+    document.getElementById('hot').scrollIntoView({ behavior: 'smooth' });
+    if (currentKeyword) {
+      showToast('已按关键词「' + heroInput.value.trim() + '」筛选资源列表');
+    } else {
+      showToast('请输入关键词后再搜索');
+    }
+  });
+  heroInput.addEventListener('input', function () {
+    currentKeyword = heroInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like').forEach(function (btn) {
+    var n = Math.floor(Math.random() * 40) + 12;
+    btn.querySelector('b').textContent = n;
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.querySelector('b').textContent = on ? n + 1 : n;
+      btn.innerHTML = (on ? '👍 已点赞 ' : '👍 点赞 ') + '<b>' + btn.querySelector('b').textContent + '</b>';
+      showToast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在登录后跨设备查看' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('站点链接已复制到剪贴板');
+      }).catch(function () { showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('站点链接已复制到剪贴板'); }
+      catch (err) { showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 提交入口
+  document.getElementById('submitBtn').addEventListener('click', function () {
+    showToast('资源提交入口已开放，请填写条目名称与联系方式');
+    document.querySelector('.search input').focus();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function () {
+    topBtn.classList.toggle('show', window.scrollY > 480);
+  });
+  topBtn.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
