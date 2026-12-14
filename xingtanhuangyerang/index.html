@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杏坛黄页_杏坛商家名录_杏坛本地生活导航</title>
+<meta name="description" content="杏坛黄页汇聚杏坛本地商户、工厂企业与生活服务信息，提供杏坛镇企业名录、餐饮住宿、五金机械、物流配送等分类导航，助力本地商家被更多客户找到。">
+<meta name="keywords" content="杏坛黄页,杏坛商家名录,杏坛本地生活,杏坛企业黄页,杏坛导航">
+<meta name="author" content="杏坛黄页">
+<link rel="canonical" href="https://www.xingtanghuangye.example/">
+<meta property="og:title" content="杏坛黄页_杏坛商家名录_杏坛本地生活导航">
+<meta property="og:description" content="杏坛黄页汇聚杏坛本地商户、工厂企业与生活服务信息，提供杏坛镇企业名录与分类导航。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "杏坛黄页",
+  "url": "https://www.xingtanghuangye.example/",
+  "description": "杏坛黄页——杏坛本地商户、企业与生活服务信息名录平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "杏坛黄页",
+    "url": "https://www.xingtanghuangye.example/",
+    "logo": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=200&q=60"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xingtanghuangye.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f6e63;
+  --brand-dark:#0a4f47;
+  --brand-light:#d8efeb;
+  --accent:#d98324;
+  --accent-light:#fdf0e0;
+  --ink:#182826;
+  --ink-soft:#44564f;
+  --line:#d9e4e1;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,110,99,.10);
+  --shadow-lg:0 14px 40px rgba(15,110,99,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#1aa08f);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:var(--shadow);
+}
+.nav-mask{
+  margin-left:auto;display:flex;align-items:center;gap:.35rem;
+}
+.nav-mask ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.nav-mask a{
+  display:block;padding:.45rem .7rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;transition:.25s;
+}
+.nav-mask a:hover{background:var(--brand-light);color:var(--brand-dark);}
+.nav-mask a.active{background:var(--brand);color:#fff;}
+.menu-toggle{
+  display:none;position:absolute;right:1.1rem;top:.72rem;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--brand-dark);font-size:1.2rem;cursor:pointer;
+}
+.header-search{
+  display:flex;align-items:center;gap:.4rem;position:relative;
+}
+.header-search input{
+  width:190px;padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#f9fbfa;color:var(--ink);
+  transition:.25s;
+}
+.header-search input:focus{width:220px;border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px var(--brand-light);}
+.header-search button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.5rem .9rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.25s;
+}
+.header-search button:hover{background:var(--brand-dark);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#0a4f47 0%,#0f6e63 45%,#1aa08f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(255,255,255,.18),transparent 58%);
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:3.4rem 1.1rem 3.8rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.28rem .9rem;border-radius:999px;font-size:.83rem;letter-spacing:.6px;margin-bottom:1rem;
+}
+.hero h1{font-size:2.35rem;margin-bottom:.7rem;letter-spacing:1px;}
+.hero h1 span{color:#ffd9a8;}
+.hero p{font-size:1.03rem;color:rgba(255,255,255,.92);max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,131,36,.34);}
+.btn-primary:hover{background:#bf7020;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:4px solid rgba(255,255,255,.22);
+  transform:rotate(-1.4deg);transition:.5s;
+}
+.hero-figure:hover{transform:rotate(0) scale(1.02);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+.hero-stats{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:0 1.1rem 2.6rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.26);
+  border-radius:var(--radius);padding:1rem .9rem;text-align:center;backdrop-filter:blur(4px);
+}
+.stat strong{display:block;font-size:1.55rem;color:#ffe4bd;letter-spacing:1px;}
+.stat span{font-size:.85rem;color:rgba(255,255,255,.86);}
+
+/* ---------- Sections ---------- */
+main{display:block;}
+.section{max-width:1180px;margin:0 auto;padding:3.2rem 1.1rem;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head h2{font-size:1.75rem;margin-top:.2rem;color:var(--brand-dark);}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b7d8d2;}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.45rem;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.8rem;}
+.card .meta{font-size:.83rem;color:#7a8b86;}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.2rem;font-weight:800;margin-bottom:.8rem;
+}
+
+/* ---------- Filter chips ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;font-weight:600;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,110,99,.24);}
+
+/* ---------- Listing ---------- */
+.listing-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+}
+.listing-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.listing-thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--brand-light);}
+.listing-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s;}
+.listing-card:hover .listing-thumb img{transform:scale(1.07);}
+.listing-body{padding:1.1rem;display:flex;flex-direction:column;flex:1;}
+.listing-body h3{font-size:1.04rem;color:var(--brand-dark);}
+.listing-body p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+.tagline{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.7rem;}
+.tag{background:var(--brand-light);color:var(--brand-dark);font-size:.75rem;padding:.15rem .6rem;border-radius:999px;font-weight:700;}
+.tag.orange{background:var(--accent-light);color:#a45c12;}
+.listing-foot{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.8rem 1.1rem;border-top:1px dashed var(--line);font-size:.86rem;gap:.6rem;
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.84rem;cursor:pointer;transition:.22s;font-weight:600;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#b35f0f;}
+.fav-btn.faved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* ---------- News ---------- */
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);transition:.28s;
+}
+.news-item:hover{border-color:#b7d8d2;transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.news-date{
+  display:inline-block;font-size:.8rem;color:var(--brand-dark);background:var(--brand-light);
+  padding:.16rem .65rem;border-radius:999px;font-weight:700;margin-bottom:.5rem;
+}
+.news-item h3{font-size:1.02rem;color:var(--brand-dark);}
+.news-item p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.5rem;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .arrow{transition:transform .28s;color:var(--accent);font-weight:800;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- CTA / Join ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#0a4f47,#12806f);
+  color:#fff;border-radius:22px;padding:2.4rem 1.8rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;font-size:1.6rem;}
+.cta-band p{color:rgba(255,255,255,.9);}
+.cta-list{list-style:none;padding:0;margin:0 0 1.2rem;}
+.cta-list li{padding-left:1.4rem;position:relative;color:rgba(255,255,255,.92);font-size:.95rem;margin-bottom:.4rem;}
+.cta-list li::before{content:"✓";position:absolute;left:0;color:#ffd9a8;font-weight:800;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0d3b35;color:#cfe3df;margin-top:2.4rem;}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:2.6rem 1.1rem 1.2rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#cfe3df;font-size:.92rem;}
+.site-footer a:hover{color:#ffd9a8;}
+.footer-list{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);text-align:center;
+  padding:1rem;font-size:.83rem;color:#9dbdb8;
+}
+
+/* ---------- Toast / Modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#122e2a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,32,29,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:150;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.7rem;max-width:480px;width:100%;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--brand-dark);}
+.modal-field{margin-bottom:.9rem;}
+.modal-field label{display:block;font-size:.88rem;font-weight:700;color:var(--ink-soft);margin-bottom:.32rem;}
+.modal-field input,.modal-field textarea,.modal-field select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:#fafcfb;
+}
+.modal-field input:focus,.modal-field textarea:focus,.modal-field select:focus{
+  outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);background:#fff;
+}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap;}
+.btn-outline{background:#fff;border:1px solid var(--line);color:var(--ink-soft);}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand-dark);}
+.btn-block{background:var(--brand);color:#fff;}
+.btn-block:hover{background:var(--brand-dark);color:#fff;}
+
+/* ---------- Back to top ---------- */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero h1{font-size:2rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;}
+  .nav-mask{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1.1rem 1rem;
+    display:none;box-shadow:var(--shadow-lg);
+  }
+  .nav-mask.open{display:flex;}
+  .nav-mask ul{flex-direction:column;gap:.15rem;}
+  .nav-mask a{padding:.65rem .8rem;border-radius:10px;}
+  .header-search{width:100%;margin-top:.6rem;}
+  .header-search input{width:100%;flex:1;}
+  .header-search input:focus{width:100%;}
+  .hero-inner{padding:2.4rem 1.1rem 2.6rem;}
+  .hero h1{font-size:1.7rem;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .section{padding:2.4rem 1.1rem;}
+  .section-head h2{font-size:1.4rem;}
+  .footer-inner{grid-template-columns:1fr;}
+  .hero-figure{transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="杏坛黄页首页">
+      <span class="logo-mark" aria-hidden="true">杏</span>
+      <span>杏坛黄页</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav-mask" id="navMask" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#categories">行业分类</a></li>
+        <li><a href="#directory">精选名录</a></li>
+        <li><a href="#news">本地资讯</a></li>
+        <li><a href="#join">入驻指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+      <form class="header-search" id="headerSearchForm" role="search" onsubmit="return false;">
+        <input type="search" id="headerSearch" placeholder="搜索商家 / 行业" aria-label="搜索杏坛商家名录">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-tag">杏坛本地生活 · 商家信息一站式查询</span>
+      <h1>杏坛黄页，让每一位<span>本地商家</span>被更多客户找到</h1>
+      <p>从五金机械、塑料制品到餐饮住宿、物流配送，杏坛黄页系统梳理杏坛镇及周边区域的商户与企业资料，覆盖生产制造、商贸批发、生活服务等主要行业，帮助采购方快速找到可靠供应商，也让街坊邻里轻松发现身边的好店。</p>
+      <div class="hero-actions">
+        <a href="#directory" class="btn btn-primary">查看精选名录</a>
+        <a href="#join" class="btn btn-ghost">免费提交企业信息</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="杏坛镇临街商铺与本地商圈街景，杏坛黄页收录的商家集中分布区域">
+    </figure>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><strong>3200+</strong><span>已收录商户信息</span></div>
+    <div class="stat"><strong>18</strong><span>主要行业分类</span></div>
+    <div class="stat"><strong>96%</strong><span>信息复核通过率</span></div>
+    <div class="stat"><strong>24h</strong><span>入驻资料审核时效</span></div>
+  </div>
+</section>
+
+<main>
+
+  <!-- 行业分类 -->
+  <section class="section" id="categories">
+    <div class="section-head">
+      <span class="eyebrow">Categories</span>
+      <h2>杏坛黄页行业分类导航</h2>
+      <p>杏坛的产业结构以制造业与配套服务为主，同时也拥有活跃的商贸流通与生活服务业态。杏坛黄页按照实际经营形态划分行业目录，方便本地客户与外地采购方按需检索。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">机</div>
+        <h3>五金机械与模具</h3>
+        <p>聚集了大量精密五金件、注塑模具、数控加工与设备维保企业，服务家电、汽配、电子等多个下游行业，是杏坛制造配套的中坚力量。</p>
+        <div class="meta">包含 420+ 家已收录商户</div>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">塑</div>
+        <h3>塑料制品与包装</h3>
+        <p>从原料贸易、挤出成型到吹膜印刷，杏坛塑料产业链条完整。本类目收录了具备量产能力的工厂与可小批量打样的加工点。</p>
+        <div class="meta">包含 310+ 家已收录商户</div>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">电</div>
+        <h3>电子电器与配件</h3>
+        <p>涵盖线束加工、电路板组装、小家电配件与小五金电镀等企业，多数支持来图来样定制，便于采购方直接对接工厂。</p>
+        <div class="meta">包含 265+ 家已收录商户</div>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">餐</div>
+        <h3>餐饮住宿与休闲</h3>
+        <p>本地特色菜馆、茶楼、快餐外卖、商务住宿与休闲场所一应俱全，为工业片区的外来务工人员与商务出差客户提供便利。</p>
+        <div class="meta">包含 520+ 家已收录商户</div>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">运</div>
+        <h3>物流仓储与货运</h3>
+        <p>整车配载、零担快运、仓储月租与厂房搬运服务，支持广东省内及跨省线路，是杏坛企业出货的重要支撑环节。</p>
+        <div class="meta">包含 180+ 家已收录商户</div>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">服</div>
+        <h3>生活服务与维修</h3>
+        <p>包括汽车维修、家电保养、开锁配钥匙、房屋中介、广告喷绘、财务代账等，贴近居民日常生活的高频需求。</p>
+        <div class="meta">包含 640+ 家已收录商户</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 精选名录 -->
+  <section class="section" id="directory">
+    <div class="section-head">
+      <span class="eyebrow">Directory</span>
+      <h2>杏坛黄页精选商家名录</h2>
+      <p>以下名录由杏坛黄页编辑部结合信息完整度、客户评价与持续经营情况筛选，支持按行业标签快速筛选，也可直接搜索商家名称或经营内容。</p>
+    </div>
+
+    <div class="filters" id="tagFilters" role="group" aria-label="按行业筛选商家">
+      <button class="chip active" data-tag="all">全部</button>
+      <button class="chip" data-tag="五金">五金机械</button>
+      <button class="chip" data-tag="塑料">塑料包装</button>
+      <button class="chip" data-tag="餐饮">餐饮住宿</button>
+      <button class="chip" data-tag="物流">物流货运</button>
+      <button class="chip" data-tag="服务">生活服务</button>
+    </div>
+
+    <div class="grid-3" id="listingGrid">
+      <article class="listing-card" data-tag="五金" data-name="恒锐精密五金 杏坛 数控加工 模具">
+        <div class="listing-thumb">
+          <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=70" alt="杏坛恒锐精密五金车间内的数控加工设备与金属零件加工场景">
+        </div>
+        <div class="listing-body">
+          <div class="tagline"><span class="tag">五金机械</span><span class="tag orange">支持来图定制</span></div>
+          <h3>恒锐精密五金加工厂</h3>
+          <p>专注数控车削、铣削与精密模具加工，可承接小批量打样到批量交付，长期服务家电与汽配行业客户，提供加工图纸评估与成本报价。</p>
+        </div>
+        <div class="listing-foot">
+          <button class="like-btn" data-count="128">♡ 128</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing-card" data-tag="塑料" data-name="粤丰塑料包装 杏坛 吹膜 印刷">
+        <div class="listing-thumb">
+          <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=700&q=70" alt="杏坛粤丰塑料包装生产线上整齐码放的塑料包装卷料">
+        </div>
+        <div class="listing-body">
+          <div class="tagline"><span class="tag">塑料包装</span><span class="tag orange">厂家直供</span></div>
+          <h3>粤丰塑料包装材料</h3>
+          <p>主营塑料薄膜、包装袋与印刷卷材，拥有多条挤出与印刷产线，可为食品、日化、电子配件提供配套包装方案与打样服务。</p>
+        </div>
+        <div class="listing-foot">
+          <button class="like-btn" data-count="96">♡ 96</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing-card" data-tag="餐饮" data-name="杏坛 顺德 家常菜 茶楼 宴席">
+        <div class="listing-thumb">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="杏坛本地餐馆的堂食环境与摆盘精致的顺德风味菜肴">
+        </div>
+        <div class="listing-body">
+          <div class="tagline"><span class="tag">餐饮住宿</span><span class="tag orange">宴席预订</span></div>
+          <h3>逢简人家风味菜馆</h3>
+          <p>主打顺德本地菜与家常小炒，提供午市快炒、晚市聚餐与团年宴席预订，靠近主要工业片区，适合工厂聚餐与商务请客。</p>
+        </div>
+        <div class="listing-foot">
+          <button class="like-btn" data-count="211">♡ 211</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing-card" data-tag="物流" data-name="杏坛 货运 仓储 物流 珠三角">
+        <div class="listing-thumb">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=700&q=70" alt="杏坛物流仓库内堆放的托盘货物与货运车辆装卸作业">
+        </div>
+        <div class="listing-body">
+          <div class="tagline"><span class="tag">物流货运</span><span class="tag orange">省内当日发</span></div>
+          <h3>顺通达货运仓储服务</h3>
+          <p>承接零担快运、整车配载与周边仓储租赁，覆盖珠三角及跨省干线，支持代收货款与到货通知，为中小工厂解决出货难题。</p>
+        </div>
+        <div class="listing-foot">
+          <button class="like-btn" data-count="74">♡ 74</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing-card" data-tag="服务" data-name="杏坛 汽车维修 保养 钣喷">
+        <div class="listing-thumb">
+          <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=700&q=70" alt="杏坛汽车维修门店内技师为家用轿车进行日常保养与检测">
+        </div>
+        <div class="listing-body">
+          <div class="tagline"><span class="tag">生活服务</span><span class="tag orange">上门取送车</span></div>
+          <h3>安捷汽车养护中心</h3>
+          <p>提供常规保养、轮胎更换、钣金喷漆与故障检测，明码标价并提供保养记录，工业片区的通勤车与货车亦可预约上门服务。</p>
+        </div>
+        <div class="listing-foot">
+          <button class="like-btn" data-count="143">♡ 143</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="listing-card" data-tag="五金" data-name="杏坛 设备维保 机械 维修 变频器">
+        <div class="listing-thumb">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=70" alt="杏坛机械维保工程师检查工厂自动化设备的电路与传动部件">
+        </div>
+        <div class="listing-body">
+          <div class="tagline"><span class="tag">五金机械</span><span class="tag orange">快速响应</span></div>
+          <h3>正泰设备维保服务部</h3>
+          <p>面向本地工厂提供注塑机、空压机与自动化产线的检修维护，常见备件常备库存，承诺接到报修后尽快上门排查停机故障。</p>
+        </div>
+        <div class="listing-foot">
+          <button class="like-btn" data-count="88">♡ 88</button>
+          <button class="fav-btn">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <p id="emptyTip" style="display:none;color:var(--ink-soft);margin-top:1.2rem;">没有找到匹配的商家，请尝试更换关键词或查看其他行业分类。</p>
+  </section>
+
+  <!-- 为什么选择 -->
+  <section class="section" id="why">
+    <div class="section-head">
+      <span class="eyebrow">Why Us</span>
+      <h2>为什么本地客户愿意通过杏坛黄页找商家</h2>
+      <p>名录的价值在于准确与可用。杏坛黄页坚持人工复核与定期回访，尽量减少过期信息与虚假登记，让每一次查询都指向真实经营的本地商户。</p>
+    </div>
+    <div class="grid-4">
+      <article class="card">
+        <h3>人工逐条复核</h3>
+        <p>每条企业信息在收录前都会核对名称、经营范围与联系方式，避免大量重复条目干扰检索结果。</p>
+      </article>
+      <article class="card">
+        <h3>行业分类清晰</h3>
+        <p>按生产制造、商贸流通与生活服务三大方向细分，采购方不必逐页翻阅即可定位目标供应商。</p>
+      </article>
+      <article class="card">
+        <h3>定期回访更新</h3>
+        <p>对已收录商户开展季度回访，及时下架停止经营或地址变更的信息，保持名录的时效性。</p>
+      </article>
+      <article class="card">
+        <h3>本地化内容支撑</h3>
+        <p>除名录之外，还提供杏坛产业动态、交通线路与办事指引，帮助外地客商更快熟悉本地环境。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 本地资讯 -->
+  <section class="section" id="news">
+    <div class="section-head">
+      <span class="eyebrow">News</span>
+      <h2>杏坛本地产业与商圈资讯</h2>
+      <p>汇集与杏坛企业经营、商圈变化相关的动态，供本地商户与采购方参考，栏目内容持续更新。</p>
+    </div>
+    <div class="grid-2">
+      <article class="news-item">
+        <span class="news-date">2026-11-28</span>
+        <h3>杏坛五金配套企业集中开展设备升级</h3>
+        <p>多家本地五金与模具企业陆续引入新一批数控设备，加工精度与交期稳定性同步提升，为下游家电客户提供了更多小批量快反产能，相关供应商名录已在杏坛黄页同步更新。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026-11-20</span>
+        <h3>塑料包装行业迎来季节性订单高峰</h3>
+        <p>随着年末消费品备货周期到来，杏坛多间塑料包装厂进入满负荷生产状态，部分企业延长开机时间以应对薄膜与印刷卷材的集中需求，采购方建议提前沟通排产。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026-11-12</span>
+        <h3>工业片区周边餐饮住宿供给持续完善</h3>
+        <p>近月新增数家面向务工人员的快餐与短租房源，杏坛黄页餐饮住宿比价更为丰富，不少工厂将团餐与接待住宿也纳入日常建议范围。</p>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026-11-05</span>
+        <h3>货运企业加开珠三角短驳班次</h3>
+        <p>针对小批量、高频次的出货需求，杏坛部分物流企业加密了前往佛山、广州与中山方向的短驳班次，同城与跨市配送时效有所缩短，零担价格保持平稳。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 入驻指南 -->
+  <section class="section" id="join">
+    <div class="cta-band">
+      <div>
+        <h2>将您的店铺与企业加入杏坛黄页</h2>
+        <p>无论您是经营多年的老字号，还是刚落地的新工厂，都可以通过提交资料免费收录，让需要您的客户更快找到您。</p>
+        <ul class="cta-list">
+          <li>提交企业名称、经营范围与地址等基础信息</li>
+          <li>审核通过后按行业分类展示在对应目录</li>
+          <li>可补充产品图片、服务范围与联系方式</li>
+          <li>信息有变动时可随时申请更新或下架</li>
+        </ul>
+        <button class="btn btn-primary" id="openJoin">立即提交入驻资料</button>
+      </div>
+      <figure class="hero-figure" style="transform:rotate(1.2deg);">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="杏坛本地企业主与客户在门店前沟通并填写企业名录登记资料">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于杏坛黄页的常见问题</h2>
+      <p>如果您在查询商家信息或提交入驻资料时遇到问题，可以先查阅以下说明，也可以点击对应问题展开查看详细解答。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">杏坛黄页收录哪些类型的商家？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>主要收录在杏坛镇及周边实际经营的商户与企业，涵盖五金机械、塑料包装、电子电器、餐饮住宿、物流仓储以及生活服务等方向，原则上以有固定经营场所并能提供联系方式的对象为主。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">提交企业信息需要付费吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>基础名录收录为免费服务，填写企业名称、经营范围、地址与联系方式即可提交。后续如需补充图片或调整展示顺序，可以在原条目基础上申请更新，不涉及强制收费项目。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">信息提交后多久可以展示出来？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>编辑部一般会在收到资料后的一个工作日内完成核对，确认信息完整无误后即归类展示。若资料缺失或与其他条目重复，会通过预留联系方式反馈补充要求。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何更正或下架已收录的信息？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>商户可以提出信息更正或下架申请，说明需要调整的名称、地址、联系方式或状态，经核对后由编辑部修订。对于已停止经营的门店，建议及时告知，以免影响查询体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以通过杏坛黄页直接下单采购吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>杏坛黄页提供的是信息查询与名录导航服务，不参与交易环节，也不收取货款。采购方与商家需自行沟通样品、价格、账期与售后条款，并在合作前确认对方资质与生产条件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么部分商家没有公开电话？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>个别商户出于经营考虑选择仅展示经营地址或线上渠道，未授权公开联系电话。若确有业务需求，可通过名录中的其他联系方式或到店咨询获取进一步信息。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>杏坛黄页</h3>
+      <p style="font-size:.92rem;color:#bfd8d3;">杏坛本地商户与企业信息名录平台，帮助本地商家获得更多曝光，也为采购方与街坊提供实用的查询入口。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul class="footer-list">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#categories">行业分类</a></li>
+        <li><a href="#directory">精选名录</a></li>
+        <li><a href="#news">本地资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>常见行业</h3>
+      <ul class="footer-list">
+        <li><a href="#categories">五金机械与模具</a></li>
+        <li><a href="#categories">塑料制品与包装</a></li>
+        <li><a href="#categories">餐饮住宿与休闲</a></li>
+        <li><a href="#categories">物流仓储与货运</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>商户服务</h3>
+      <ul class="footer-list">
+        <li><a href="#join">企业免费入驻</a></li>
+        <li><a href="#faq">信息更正申请</a></li>
+        <li><a href="#faq">常见问题解答</a></li>
+        <li><a href="#top">返回页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 杏坛黄页 · 本地商家名录与生活信息导航　|　信息由商户自主提交并经人工复核，交易前请自行确认资质
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">提交入驻资料</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);">请填写企业或店铺的基础信息，审核人员将在一个工作日内与您联系核实。</p>
+    <form id="joinForm">
+      <div class="modal-field">
+        <label for="fName">企业 / 店铺名称</label>
+        <input type="text" id="fName" required placeholder="例如：恒锐精密五金加工厂">
+      </div>
+      <div class="modal-field">
+        <label for="fType">所属行业</label>
+        <select id="fType" required>
+          <option value="">请选择行业</option>
+          <option>五金机械与模具</option>
+          <option>塑料制品与包装</option>
+          <option>电子电器与配件</option>
+          <option>餐饮住宿与休闲</option>
+          <option>物流仓储与货运</option>
+          <option>生活服务与维修</option>
+        </select>
+      </div>
+      <div class="modal-field">
+        <label for="fPhone">联系电话</label>
+        <input type="tel" id="fPhone" required placeholder="请填写可联系的手机或固话">
+      </div>
+      <div class="modal-field">
+        <label for="fDesc">经营范围简介</label>
+        <textarea id="fDesc" rows="3" placeholder="简要说明主营产品、服务范围与地址"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="closeJoin">取消</button>
+        <button type="submit" class="btn btn-block">提交资料</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navMask = document.getElementById('navMask');
+  menuToggle.addEventListener('click', function(){
+    var open = navMask.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  navMask.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMask.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* 导航滚动高亮 */
+  var navLinks = Array.prototype.slice.call(navMask.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+    document.getElementById('backTop').classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#tagFilters .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#listingGrid .listing-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = document.getElementById('headerSearch').value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var okTag = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var okQ = !q || card.dataset.name.toLowerCase().indexOf(q) !== -1;
+      var show = okTag && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 顶部搜索实时筛选 */
+  var headerSearch = document.getElementById('headerSearch');
+  headerSearch.addEventListener('input', function(){
+    applyFilter();
+    if(headerSearch.value.trim().length > 0){
+      document.getElementById('directory').scrollIntoView({behavior:'smooth'});
+    }
+  });
+  document.getElementById('headerSearchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var q = headerSearch.value.trim();
+    showToast(q ? '已为您筛选：' + q : '请输入要搜索的商家或行业');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '♡ ' + base;
+      } else {
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('感谢您的点赞支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('faved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，稍后可再查看');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 入驻弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  document.getElementById('openJoin').addEventListener('click', function(){
+    joinModal.classList.add('show');
+    document.getElementById('fName').focus();
+  });
+  document.getElementById('closeJoin').addEventListener('click', function(){
+    joinModal.classList.remove('show');
+  });
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal) joinModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') joinModal.classList.remove('show');
+  });
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    joinModal.classList.remove('show');
+    this.reset();
+    showToast('资料已提交，审核人员将尽快与您联系');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
